@@ -1,4 +1,4 @@
-# Aspiring UI/UX Designer, Web Developer, & Network Engineer
+<h1 align="center">Aspiring UI/UX Designer, Web Developer, & Network Engineer</h1>
 
 - I'm an Information Technology graduate specializing in Network Security.
 - I'm continuously developing my skills in network engineering, web development, and UI/UX design.
