@@ -18,14 +18,14 @@ TikTok:     tiktok.com/@d0kgo007
 <td valign="top">
 
 ```yaml
-# rai@raitech ------------------------------------
+# rai@raitech -------------------------------------
 Role:       Aspiring UI/UX Designer, Web Developer
 Role.Also:  Aspiring Network Engineer
 Focus:      Intuitive, user-centered experiences
 Learning:   UI/UX, Web Development, Python
 Pronouns:   He/Him
 
-# Currently --------------------------------------
+# Currently ---------------------------------------
 Building:   My Python GitHub repository
 Practicing: Mini-projects and problem-solving exercises
 Open.To:    UI/UX collaborations (web and mobile)
@@ -33,7 +33,7 @@ Can.Help:   Wireframing, prototyping, design to code
 Ask.Me:     UI/UX, usability principles, front-end
 Fun.Fact:   I enjoy making learning roadmaps for others
 
-# About ------------------------------------------
+# About -------------------------------------------
 Enjoys:     Building functional, engaging things
 Goal:       User-centered web and mobile apps
 Motto:      Growth is better when it's shared
