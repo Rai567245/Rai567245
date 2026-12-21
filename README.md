@@ -71,7 +71,7 @@ Following:        16
 <td colspan="2">
 
 ```yaml
-# About Me ---------------------------------------------------------------------------------------------
+# About Me --------------------------------------------------------------------------------------------------------
 About.Me: |
   I’m a passionate and curious developer who enjoys building things that are both functional and
   visually engaging. I’m currently focused on growing my Python GitHub repository, where I explore
