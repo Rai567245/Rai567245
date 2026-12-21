@@ -1,40 +1,59 @@
 <h1 align="center">Aspiring UI/UX Designer, Web Developer, & Network Engineer</h1>
 
+<table align="center">
+<tr>
+<td valign="top">
+
 ```yaml
-# rai@raitech -----------------------------------------------------------
-Role:               Aspiring UI/UX Designer, Web Developer
-Role.Also:          Aspiring Network Engineer
-Focus:              Intuitive, user-centered experiences
-Learning:           UI/UX, Web Development, Python
-Pronouns:           He/Him
+# rai@raitech ------------------------------------
+Role:       Aspiring UI/UX Designer, Web Developer
+Role.Also:  Aspiring Network Engineer
+Focus:      Intuitive, user-centered experiences
+Learning:   UI/UX, Web Development, Python
+Pronouns:   He/Him
 
-# Currently -------------------------------------------------------------
-Building:           My Python GitHub repository
-Practicing:         Mini-projects and problem-solving exercises
-Open.To:            UI/UX collaborations (web and mobile)
-Can.Help:           Wireframing, prototyping, design to code
-Ask.Me:             UI/UX, usability principles, front-end
-Fun.Fact:           I enjoy making learning roadmaps for others
+# Currently --------------------------------------
+Building:   My Python GitHub repository
+Practicing: Mini-projects and problem-solving exercises
+Open.To:    UI/UX collaborations (web and mobile)
+Can.Help:   Wireframing, prototyping, design to code
+Ask.Me:     UI/UX, usability principles, front-end
+Fun.Fact:   I enjoy making learning roadmaps for others
 
-Languages.Code:     C++, Java, Python, PHP, JavaScript
-Languages.Markup:   HTML5, CSS3
-Frameworks:         Bootstrap, Tailwind, JavaFX
-Databases:          MySQL, PostgreSQL, MongoDB
-Design:             Figma, Framer, Canva
-Tools:              Git, GitHub, Apache, Netlify, Vercel
-Network:            Cisco
-
-# Contact ---------------------------------------------------------------
-Facebook:           ivanrenzmagalong
-LinkedIn:           vanrey-magalong-6852892ba
-Instagram:          rai.tech007
-TikTok:             @d0kgo007
-
-# GitHub Stats ----------------------------------------------------------
-Repos:              9
-Followers:          12
-Following:          16
+# About ------------------------------------------
+Enjoys:     Building functional, engaging things
+Goal:       User-centered web and mobile apps
+Motto:      Growth is better when it's shared
 ```
+
+</td>
+<td valign="top">
+
+```yaml
+# Tech Stack -------------------------------------
+Languages.Code:   C++, Java, Python, PHP, JavaScript
+Languages.Markup: HTML5, CSS3
+Frameworks:       Bootstrap, Tailwind, JavaFX
+Databases:        MySQL, PostgreSQL, MongoDB
+Design:           Figma, Framer, Canva
+Tools:            Git, GitHub, Apache, Netlify, Vercel
+Network:          Cisco
+
+# Contact ----------------------------------------
+Facebook:         ivanrenzmagalong
+LinkedIn:         vanrey-magalong-6852892ba
+Instagram:        rai.tech007
+TikTok:           @d0kgo007
+
+# GitHub Stats -----------------------------------
+Repos:            9
+Followers:        12
+Following:        16
+```
+
+</td>
+</tr>
+</table>
 
 <div align="center">
   
