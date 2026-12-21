@@ -77,12 +77,13 @@ About.Me:
 I’m a passionate and curious developer who enjoys building things that are both functional and visually engaging. 
 I’m currently focused on growing my Python GitHub repository, where I exploreconcepts, mini-projects, and learning 
 exercises that sharpen my problem-solving skills. Alongside Python, I’m continuously learning UI/UX design, 
-web development, and modern design tools, aiming to create user-centered experiences for both web and mobile applications.
+web development, and modern design tools, aiming to create user-centered experiences for both web and mobile 
+applications.
 
-I have a strong interest in UI/UX design, especially in crafting intuitive interfaces that balance usability and aesthetics. 
-I’m always open to collaborating on UI/UX projects, whether it’s wireframing, prototyping, or translating designs into code. 
-Beyond coding and design, I enjoy helpingothers by sharing learning roadmaps and guidance, because I believe growth is better 
-when it’s shared.
+I have a strong interest in UI/UX design, especially in crafting intuitive interfaces that balance usability and 
+aesthetics. I’m always open to collaborating on UI/UX projects, whether it’s wireframing, prototyping, or translating
+designs into code. Beyond coding and design, I enjoy helpingothers by sharing learning roadmaps and guidance, 
+because I believe growth is better when it’s shared.
 ```
 
 </td>
