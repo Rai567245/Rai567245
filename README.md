@@ -5,14 +5,14 @@
 <td valign="top">
 
 ```yaml
-# rai@raitech -----------------------------------------
+# rai@raitech ------------------------------------
 Role:       Aspiring UI/UX Designer, Web Developer
 Role.Also:  Aspiring Network Engineer
 Focus:      Intuitive, user-centered experiences
 Learning:   UI/UX, Web Development, Python
 Pronouns:   He/Him
 
-# Currently -------------------------------------------
+# Currently --------------------------------------
 Building:   My Python GitHub repository
 Practicing: Mini-projects and problem-solving exercises
 Open.To:    UI/UX collaborations (web and mobile)
@@ -20,7 +20,7 @@ Can.Help:   Wireframing, prototyping, design to code
 Ask.Me:     UI/UX, usability principles, front-end
 Fun.Fact:   I enjoy making learning roadmaps for others
 
-# About -----------------------------------------------
+# About ------------------------------------------
 Enjoys:     Building functional, engaging things
 Goal:       User-centered web and mobile apps
 Motto:      Growth is better when it's shared
@@ -30,7 +30,7 @@ Motto:      Growth is better when it's shared
 <td valign="top">
 
 ```yaml
-# Tech Stack ------------------------------------------
+# Tech Stack -------------------------------------
 Languages.Code:   C++, Java, Python, PHP, JavaScript
 Languages.Markup: HTML5, CSS3
 Frameworks:       Bootstrap, Tailwind, JavaFX
@@ -39,13 +39,13 @@ Design:           Figma, Framer, Canva
 Tools:            Git, GitHub, Apache, Netlify, Vercel
 Network:          Cisco
 
-# Contact ---------------------------------------------
+# Contact ----------------------------------------
 Facebook:         ivanrenzmagalong
 LinkedIn:         vanrey-magalong-6852892ba
 Instagram:        rai.tech007
 TikTok:           @d0kgo007
 
-# GitHub Stats ----------------------------------------
+# GitHub Stats -----------------------------------
 Repos:            9
 Followers:        12
 Following:        16
@@ -55,13 +55,30 @@ Following:        16
 </tr>
 </table>
 
+<table align="center">
+<tr>
+<td>
+
+```yaml
+# About Me ---------------------------------------------------------------------------------------------------------
+About.Me: |
+  I’m a passionate and curious developer who enjoys building things that are both functional and visually engaging.
+  I’m currently focused on growing my Python GitHub repository, where I explore concepts, mini-projects, and
+  learning exercises that sharpen my problem-solving skills. Alongside Python, I’m continuously learning UI/UX
+  design, web development, and modern design tools, aiming to create user-centered experiences for both web and
+  mobile applications.
+
+  I have a strong interest in UI/UX design, especially in crafting intuitive interfaces that balance usability and
+  aesthetics. I’m always open to collaborating on UI/UX projects, whether it’s wireframing, prototyping, or
+  translating designs into code. Beyond coding and design, I enjoy helping others by sharing learning roadmaps and
+  guidance, because I believe growth is better when it’s shared.
+```
+
+</td>
+</tr>
+</table>
+
 <div align="center">
-  
-<h3>About Me</h3>
-
-<p align="justify">I’m a passionate and curious developer who enjoys building things that are both functional and visually engaging. I’m currently focused on growing my Python GitHub repository, where I explore concepts, mini-projects, and learning exercises that sharpen my problem-solving skills. Alongside Python, I’m continuously learning UI/UX design, web development, and modern design tools, aiming to create user-centered experiences for both web and mobile applications.</p>
-
-<p align="justify">I have a strong interest in UI/UX design, especially in crafting intuitive interfaces that balance usability and aesthetics. I’m always open to collaborating on UI/UX projects, whether it’s wireframing, prototyping, or translating designs into code. Beyond coding and design, I enjoy helping others by sharing learning roadmaps and guidance, because I believe growth is better when it’s shared.</p>
 
 <h3>Socials</h3>
 
