@@ -4,7 +4,7 @@
 <td colspan="2">
 
 ```yaml
-# Socials ----------------------------------------------------------------------------------------------
+# Socials ----------------------------------------------------------------------------------------------------------------
 Facebook:   facebook.com/ivanrenzmagalong
 Instagram:  instagram.com/rai.tech007
 LinkedIn:   linkedin.com/in/vanrey-magalong-6852892ba
