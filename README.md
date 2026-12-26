@@ -4,7 +4,7 @@
 <td colspan="2">
 
 ```yaml
-# Certifications ----------------------------------------------------------------------------------------------------------
+# Certifications -----------------------------------------------------------------------------------------------------
 (1) Google AI Professional (Coursera):
 - https://www.coursera.org/account/accomplishments/specialization/PSAT7IC6T126
 (2) Technical Support Fundamentals (Coursera): 
