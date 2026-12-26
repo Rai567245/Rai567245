@@ -4,11 +4,11 @@
 <td colspan="2">
 
 ```yaml
-# Socials ---------------------------------------------------------------------------------------------------------
-Facebook:   facebook.com/ivanrenzmagalong
-Instagram:  instagram.com/rai.tech007
-LinkedIn:   linkedin.com/in/vanrey-magalong-6852892ba
-TikTok:     tiktok.com/@d0kgo007
+# Certifications ----------------------------------------------------------------------------------------------------------
+Google AI Professional (Coursera): https://www.coursera.org/account/accomplishments/specialization/PSAT7IC6T126
+Technical Support Fundamentals (Coursera): https://www.coursera.org/account/accomplishments/records/7MYUYKAO1131g-6852892ba
+Security & Connectivity Support (Cisco): https://www.credly.com/earner/earned/badge/aeb5e1b4-3427-4ff0-a5a1-cf2bf22d7d50
+Network Support & Security (Cisco): https://www.credly.com/earner/earned/badge/5fd2f774-91e1-4495-ad5d-c863a382c73e
 ```
 
 </td>
